@@ -1,0 +1,19 @@
+<suite name = "testsuite">
+    <test name = "Testcase1">
+        <classes>
+            <class name = "org.automation.AppTest">
+
+            </class>
+            <class name = "org.automation.AppTest1">
+
+            </class>
+        </classes>
+        <class>
+            <class name = "org.automation.AppTest3">
+
+            </class>
+        </class>
+    </test>
+</suite>
+
+
